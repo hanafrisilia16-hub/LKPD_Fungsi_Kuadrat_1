@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LKPD Interaktif: Fungsi Kuadrat</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+            background-color: #e0f7fa;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #ffffff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #01579b;
+        }
+        h3 {
+            color: #00796b;
+        }
+        .geogebra-container {
+            width: 100%;
+            border: 1px solid #0288d1;
+            border-radius: 4px;
+            margin-top: 20px;
+            overflow: hidden;
+        }
+        .geogebra-applet {
+            width: 100%;
+            height: 600px;
+        }
+        .instructions, .questions {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #f1f8e9;
+            border: 1px solid #c8e6c9;
+            border-radius: 6px;
+        }
+        ol, ul {
+            margin-left: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            background-color: #ffffff;
+        }
+        th, td {
+            border: 1px dashed #78909c;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #b3e5fc;
+            color: #01579b;
+        }
+        textarea {
+            width: 100%;
+            min-height: 80px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            resize: vertical;
+        }
+        .step-heading {
+            background-color: #0288d1;
+            color: #ffffff;
+            padding: 8px;
+            border-radius: 4px;
+            margin-top: 20px;
+        }
+        .save-button {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        .save-button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Lembar Kerja Peserta Didik (LKPD) Interaktif</h1>
+    <p><strong>Mata Pelajaran:</strong> Matematika</p>
+    <p><strong>Materi:</strong> Fungsi Kuadrat</p>
+    <p>Nama : <td><textarea placeholder="Jawaban..."></textarea></td></p>
+    <p>Kelas :<td><textarea placeholder="Jawaban..."></textarea></td></p>
+    <hr>
+    
+    <form id="submissionForm" action="AKfycbxzRe3Td4kRgaIGwiGsv8_qaTOHSkEd2JiwQm9gotU" method="post" target="_blank">
+    ...
+</form>
+        <div class="instructions">
+            <h2>Petunjuk Pengerjaan</h2>
+            <p>1. Arahkan kursor pada titik tiga pada kolom geogebra dan pilih tanpilan Aljabar</p>
+            <p>2. Buat garis bantu untuk memudahkan pengerjaan</p>
+            <p>3. Ketik pada input f(x) = ax2 + bx + c</p>
+            <p>4. Geser slider sesuai kolom yang disediakan </p>
+            <p>5. Isi semua jawaban pada kolom yang disediakan. Setelah selesai, klik tombol "Simpan Jawaban" di bawah.</p>
+        </div>
+
+        <div class="geogebra-container">
+            <iframe class="geogebra-applet" src="https://www.geogebra.org/classic?id=m7h9j1p3" frameborder="0" allowfullscreen></iframe>
+        </div>
+
+        <div class="questions">
+            <h3 class="step-heading">Langkah 2: Geser slider a, b, dan c. Isilah tabel berikut:</h3>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>a</th>
+                        <th>b</th>
+                        <th>c</th>
+                        <th>Bentuk Parabola<br>(Terbuka ke)</th>
+                        <th>Titik Puncak (x, y)</th>
+                        <th>Akar-akar (x)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>1</td>
+                        <td>1</td>
+                        <td>2</td>
+                        <td><textarea name="bentuk1" placeholder="Jawaban..."></textarea></td>
+                        <td><textarea name="puncak1" placeholder="Jawaban..."></textarea></td>
+                        <td><textarea name="akar1" placeholder="Jawaban..."></textarea></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>-1</td>
+                        <td>2</td>
+                        <td>-3</td>
+                        <td><textarea name="bentuk2" placeholder="Jawaban..."></textarea></td>
+                        <td><textarea name="puncak2" placeholder="Jawaban..."></textarea></td>
+                        <td><textarea name="akar2" placeholder="Jawaban..."></textarea></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>2</td>
+                        <td>-4</td>
+                        <td>-6</td>
+                        <td><textarea name="bentuk3" placeholder="Jawaban..."></textarea></td>
+                        <td><textarea name="puncak3" placeholder="Jawaban..."></textarea></td>
+                        <td><textarea name="akar3" placeholder="Jawaban..."></textarea></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <h3 class="step-heading">Langkah 3: Jawablah pertanyaan berikut:</h3>
+            
+            <ol>
+                <li>
+                    <p>Bagaimana pengaruh tanda koefisien **a** terhadap arah buka parabola?</p>
+                    <textarea name="pertanyaanA" placeholder="Tulis jawaban Anda di sini..."></textarea>
+                </li>
+                <li>
+                    <p>Apa pengaruh nilai **c** terhadap posisi grafik di sumbu Y?</p>
+                    <textarea name="pertanyaanC" placeholder="Tulis jawaban Anda di sini..."></textarea>
+                </li>
+                <li>
+                    <p>Bagaimana menentukan titik puncak dari grafik?</p>
+                    <textarea name="pertanyaanPuncak" placeholder="Tulis jawaban Anda di sini..."></textarea>
+                </li>
+            </ol>
+
+            <button type="submit" class="save-button">Simpan Jawaban</button>
+        </div>
+    </form>
+</div>
+Created by FH91
+</body>
+</html>
